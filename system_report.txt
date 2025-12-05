@@ -1,0 +1,25 @@
+System Report - 2025-12-05 19:04:28
+========================================
+
+=== Basic System Info ===
+hostname: Hey-Rusu
+ip_address: 127.0.1.1
+system: Linux
+release: 6.14.0-36-generic
+version: #36~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 15 15:45:17 UTC 2
+kernel: 6.14.0-36-generic
+
+=== CPU Info ===
+physical_cores: 8
+total_cores: 8
+cpu_usage_percent: 9.8
+
+=== Memory Info ===
+total_ram_gb: 7.18
+used_ram_gb: 5.47
+ram_usage_percent: 76.1
+
+=== Disk Info ===
+total_disk_gb: 467.35
+used_disk_gb: 30.11
+disk_usage_percent: 6.8
